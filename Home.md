@@ -1,1 +1,1 @@
-Welcome to the android-photo-upload-azure-blob wiki!
+Welcome to the android-photo-upload-azure-blob wiki! New edit
